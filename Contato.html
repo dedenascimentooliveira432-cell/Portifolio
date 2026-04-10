@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contato | André Nascimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">AN</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html" class="active">Contato</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+      <li><a href="sobre.html" onclick="closeMenu()">Sobre</a></li>
+      <li><a href="projetos.html" onclick="closeMenu()">Projetos</a></li>
+      <li><a href="contato.html" onclick="closeMenu()">Contato</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="red-orb orb1"></div>
+    <div class="page-hero-label">/ Contato</div>
+    <h1 class="page-hero-title">
+      <span>Vamos</span>
+      <span class="italic"> conversar</span>
+    </h1>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+
+    <!-- INFO -->
+    <div class="contact-info">
+      <div class="section-label">/ Onde me encontrar</div>
+      <h2>Sempre aberto a<br><em>novas conexões</em></h2>
+      <p>Se você tem um projeto, uma ideia, ou só quer trocar uma ideia, me manda uma mensagem. Responderei o mais rápido possível.</p>
+
+      <div class="contact-links">
+
+        <a href="mailto:seuemail@email.com" class="contact-link-item">
+          <div class="contact-link-icon">✉️</div>
+          <div class="contact-link-text">
+            <strong>Email</strong>
+            <span>seuemail@email.com</span>
+          </div>
+        </a>
+
+        <a href="https://linkedin.com/in/seu-perfil" target="_blank" class="contact-link-item">
+          <div class="contact-link-icon">💼</div>
+          <div class="contact-link-text">
+            <strong>LinkedIn</strong>
+            <span>linkedin.com/in/seu-perfil</span>
+          </div>
+        </a>
+
+        <a href="https://github.com/seu-usuario" target="_blank" class="contact-link-item">
+          <div class="contact-link-icon">🐙</div>
+          <div class="contact-link-text">
+            <strong>GitHub</strong>
+            <span>github.com/seu-usuario</span>
+          </div>
+        </a>
+
+        <a href="https://wa.me/5500000000000" target="_blank" class="contact-link-item">
+          <div class="contact-link-icon">📱</div>
+          <div class="contact-link-text">
+            <strong>WhatsApp</strong>
+            <span>+55 (00) 00000-0000</span>
+          </div>
+        </a>
+
+        <a href="https://instagram.com/seu-perfil" target="_blank" class="contact-link-item">
+          <div class="contact-link-icon">📷</div>
+          <div class="contact-link-text">
+            <strong>Instagram</strong>
+            <span>@seu-perfil</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="contact-form-wrap">
+      <h3>Envie uma <em>mensagem</em></h3>
+
+      <div id="formSuccess" class="form-success">
+        Mensagem enviada com sucesso! Em breve entrarei em contato. 🥊
+      </div>
+
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="nome">Seu Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Como você se chama?" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Seu Email</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="assunto">Assunto</label>
+          <input type="text" id="assunto" name="assunto" placeholder="Sobre o que é?">
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Conta mais sobre seu projeto ou ideia..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Enviar Mensagem</button>
+      </form>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">AN</div>
+    <p>© 2025 André Nascimento · Lutador de MMA & Desenvolvedor Web</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

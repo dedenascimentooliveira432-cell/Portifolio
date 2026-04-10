@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>André Nascimento | Desenvolvedor Web & Lutador de MMA</title>
+  <meta name="description" content="André Nascimento, desenvolver web e lutador de MMA. Conheça meus projetos, habilidades e experiência.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-icon">🥊🤓</span>
+      <span class="logo-text">André</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home" class="nav-link active">Início</a></li>
+      <li><a href="#sobre" class="nav-link">Sobre</a></li>
+      <li><a href="#projetos" class="nav-link">Projetos</a></li>
+      <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+      <li><a href="#contato" class="nav-link">Contato</a></li>
+      <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">🌙</button>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <div class="hero-background">
+    <div class="gradient-box grad-1"></div>
+    <div class="gradient-box grad-2"></div>
+    <div class="gradient-box grad-3"></div>
+  </div>
+
+  <div class="hero-container">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Olá! Sou <span class="highlight">André Nascimento</span>
+      </h1>
+      
+      <p class="hero-subtitle">
+        Desenvolvedor Web Fullstack & Atleta de MMA
+      </p>
+
+      <p class="hero-description">
+        Combino criatividade e técnica para criar experiências web incríveis. Disciplina, foco e dedicação em cada projeto.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projetos" class="btn btn-primary">
+          <span>Ver Meus Projetos</span>
+          <span class="arrow">→</span>
+        </a>
+        <a href="#contato" class="btn btn-secondary">
+          <span>Entrar em Contato</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="social-links">
+        <a href="#" class="social-icon" title="GitHub">GH</a>
+        <a href="#" class="social-icon" title="LinkedIn">IN</a>
+        <a href="#" class="social-icon" title="Instagram">IG</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="avatar-box">
+        <div class="avatar">AN</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="mouse"></div>
+  </div>
+</section>
+
+<!-- SOBRE SECTION -->
+<section id="sobre" class="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2 class="section-title">Sobre Mim</h2>
+    </div>
+
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          Sou um desenvolvedor Web apaixonado por criar soluções inovadoras e interfaces intuitivas. Com experiência em desenvolvimento Fullstack, trabalho com as tecnologias mais modernas para entregar projetos de qualidade.
+        </p>
+
+        <p>
+          Além da programação, sou lutador de MMA, o que me ensina sobre disciplina, resiliência e trabalho em equipe. Essas qualidades trazem significado ao meu trabalho como desenvolvedor.
+        </p>
+
+        <p>
+          Meu objetivo é criar produtos digitais que façam diferença e ajudem pessoas e negócios a alcançarem seus objetivos. Cada projeto é uma oportunidade de aprender e crescer.
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <h3>15+</h3>
+            <p>Projetos Concluídos</p>
+          </div>
+          <div class="stat">
+            <h3>50+</h3>
+            <p>Clientes Satisfeitos</p>
+          </div>
+          <div class="stat">
+            <h3>3+</h3>
+            <p>Anos de Experiência</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-image">
+        <div class="image-placeholder">
+          <img src="" alt="" class="profile-image">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS SECTION -->
+<section id="projetos" class="projects">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2 class="section-title">Meus Projetos</h2>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-placeholder">☕</div>
+        </div>
+        <div class="project-content">
+          <h3>Site Cafeteria Premium</h3>
+          <p>Landing page moderna com cardápio interativo, sistema de pedidos e integração com redes sociais.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Firebase</span>
+          </div>
+          <a href="#" class="project-link">Ver Projeto →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-placeholder">🐾</div>
+        </div>
+        <div class="project-content">
+          <h3>Clínica Veterinária Online</h3>
+          <p>Plataforma completa com agendamento online, histórico de consultas e integração com WhatsApp.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">Stripe</span>
+          </div>
+          <a href="#" class="project-link">Ver Projeto →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-placeholder">🏢</div>
+        </div>
+        <div class="project-content">
+          <h3>Dashboard Empresarial</h3>
+          <p>Sistema de análise de dados com gráficos em tempo real, relatórios e controle de usuários.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Chart.js</span>
+            <span class="tech-tag">API REST</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+          <a href="#" class="project-link">Ver Projeto →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-placeholder">🛒</div>
+        </div>
+        <div class="project-content">
+          <h3>E-commerce Full Stack</h3>
+          <p>Loja online completa com carrinho, pagamento, autenticação e painel administrativo.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Prisma</span>
+            <span class="tech-tag">Vercel</span>
+          </div>
+          <a href="#" class="project-link">Ver Projeto →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-placeholder">🎮</div>
+        </div>
+        <div class="project-content">
+          <h3>Jogo Interativo Web</h3>
+          <p>Jogo 2D com física realista, sons, leaderboard e salvar progresso na nuvem.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Phaser</span>
+            <span class="tech-tag">Canvas</span>
+            <span class="tech-tag">WebSocket</span>
+            <span class="tech-tag">Cloud Storage</span>
+          </div>
+          <a href="#" class="project-link">Ver Projeto →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-placeholder">📱</div>
+        </div>
+        <div class="project-content">
+          <h3>Aplicativo Móvel PWA</h3>
+          <p>Aplicativo progressivo com suporte offline, notificações push e sincronização automática.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">PWA</span>
+            <span class="tech-tag">Service Worker</span>
+            <span class="tech-tag">WebAssembly</span>
+            <span class="tech-tag">IndexedDB</span>
+          </div>
+          <a href="#" class="project-link">Ver Projeto →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES SECTION -->
+<section id="habilidades" class="skills">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2 class="section-title">Habilidades & Tecnologias</h2>
+    </div>
+
+    <div class="skills-wrapper">
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">HTML5</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">CSS3 & SASS</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">JavaScript</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 92%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">React</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Next.js</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">TypeScript</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Backend</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">Node.js</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 87%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Express</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 89%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">MongoDB</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 84%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">PostgreSQL</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 82%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Firebase</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Python</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 78%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Ferramentas & Extras</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span class="skill-name">Git & GitHub</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 93%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Docker</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 80%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Figma & Design</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 75%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">AWS & Cloud</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 76%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">SEO & Performance</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 88%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Responsividade</span>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 94%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO SECTION -->
+<section id="contato" class="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2 class="section-title">Vamos Trabalhar Juntos</h2>
+    </div>
+
+    <div class="contact-content">
+      <div class="contact-text">
+        <p>
+          Estou sempre aberto a novas oportunidades e desafios. Se você tem um projeto em mente ou gostaria de conversar sobre desenvolvimento web, entre em contato!
+        </p>
+
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-label">Email</span>
+            <a href="mailto:andre@example.com">andre@example.com</a>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Telefone</span>
+            <a href="tel:+5511999999999">(11) 99999-9999</a>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Localização</span>
+            <p>São Paulo, Brasil</p>
+          </div>
+        </div>
+
+        <div class="social-links-large">
+          <a href="#" class="social-btn" title="GitHub">GitHub</a>
+          <a href="#" class="social-btn" title="LinkedIn">LinkedIn</a>
+          <a href="#" class="social-btn" title="Instagram">Instagram</a>
+          <a href="#" class="social-btn" title="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Nome</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Assunto</label>
+          <input type="text" id="subject" name="subject" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>André Nascimento</h4>
+        <p>Desenvolvedor Web & Lutador de MMA</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Links Rápidos</h4>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Redes Sociais</h4>
+        <ul>
+          <li><a href="#" target="_blank">GitHub</a></li>
+          <li><a href="#" target="_blank">LinkedIn</a></li>
+          <li><a href="#" target="_blank">Instagram</a></li>
+          <li><a href="#" target="_blank">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 André Nascimento. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

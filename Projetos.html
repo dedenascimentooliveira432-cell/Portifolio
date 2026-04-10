@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projetos | André Nascimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">AN</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="projetos.html" class="active">Projetos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+      <li><a href="sobre.html" onclick="closeMenu()">Sobre</a></li>
+      <li><a href="projetos.html" onclick="closeMenu()">Projetos</a></li>
+      <li><a href="contato.html" onclick="closeMenu()">Contato</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="red-orb orb1"></div>
+    <div class="page-hero-label">/ Portfólio</div>
+    <h1 class="page-hero-title">
+      <span>Meus</span>
+      <span class="italic"> Projetos</span>
+    </h1>
+  </section>
+
+  <!-- PROJECTS GRID -->
+  <section class="projects-grid">
+
+    <!-- PROJETO 1 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- Substitua o conteúdo abaixo pela sua imagem: <img src="img/cafeteria.png" alt="Site Cafeteria"> -->
+        <div class="project-img-placeholder">
+          <span>☕</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">01</div>
+      </div>
+      <div class="project-info">
+        <h3>Site para Cafeteria</h3>
+        <p>Landing page moderna para cafeteria local, com apresentação de produtos, cardápio interativo e seção de contato.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETO 2 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- Substitua o conteúdo abaixo pela sua imagem: <img src="img/clinica.png" alt="Clínica Veterinária"> -->
+        <div class="project-img-placeholder">
+          <span>🐾</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">02</div>
+      </div>
+      <div class="project-info">
+        <h3>Site Clínica Veterinária</h3>
+        <p>Site completo para clínica veterinária com agendamento online, apresentação de serviços e equipe profissional.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETO 3 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- <img src="img/projeto3.png" alt="Projeto 3"> -->
+        <div class="project-img-placeholder">
+          <span>🌐</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">03</div>
+      </div>
+      <div class="project-info">
+        <h3>Projeto 3</h3>
+        <p>Descrição do seu terceiro projeto. Explique o que ele faz e qual problema resolve.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETO 4 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- <img src="img/projeto4.png" alt="Projeto 4"> -->
+        <div class="project-img-placeholder">
+          <span>💻</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">04</div>
+      </div>
+      <div class="project-info">
+        <h3>Projeto 4</h3>
+        <p>Descrição do seu quarto projeto. Explique o que ele faz e qual problema resolve.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETO 5 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- <img src="img/projeto5.png" alt="Projeto 5"> -->
+        <div class="project-img-placeholder">
+          <span>🎨</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">05</div>
+      </div>
+      <div class="project-info">
+        <h3>Projeto 5</h3>
+        <p>Descrição do seu quinto projeto. Explique o que ele faz e qual problema resolve.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETO 6 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- <img src="img/projeto6.png" alt="Projeto 6"> -->
+        <div class="project-img-placeholder">
+          <span>📱</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">06</div>
+      </div>
+      <div class="project-info">
+        <h3>Projeto 6</h3>
+        <p>Descrição do seu sexto projeto. Explique o que ele faz e qual problema resolve.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETO 7 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- <img src="img/projeto7.png" alt="Projeto 7"> -->
+        <div class="project-img-placeholder">
+          <span>🚀</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">07</div>
+      </div>
+      <div class="project-info">
+        <h3>Projeto 7</h3>
+        <p>Descrição do seu sétimo projeto. Explique o que ele faz e qual problema resolve.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETO 8 -->
+    <div class="project-card">
+      <div class="project-img">
+        <!-- <img src="img/projeto8.png" alt="Projeto 8"> -->
+        <div class="project-img-placeholder">
+          <span>⚡</span>
+          <p>Adicione seu screenshot aqui</p>
+        </div>
+        <div class="project-number">08</div>
+      </div>
+      <div class="project-info">
+        <h3>Projeto 8</h3>
+        <p>Descrição do seu oitavo projeto. Explique o que ele faz e qual problema resolve.</p>
+        <div class="project-footer">
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a href="#" class="project-link" target="_blank">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="cta-inner">
+      <p>Gostou do que viu?</p>
+      <h2>Vamos criar algo juntos.</h2>
+      <a href="contato.html" class="btn-primary">Fale Comigo</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">AN</div>
+    <p>© 2025 André Nascimento · Lutador de MMA & Desenvolvedor Web</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

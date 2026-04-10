@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sobre | André Nascimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">AN</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sobre.html" class="active">Sobre</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" onclick="closeMenu()">Home</a></li>
+      <li><a href="sobre.html" onclick="closeMenu()">Sobre</a></li>
+      <li><a href="projetos.html" onclick="closeMenu()">Projetos</a></li>
+      <li><a href="contato.html" onclick="closeMenu()">Contato</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="red-orb orb1"></div>
+    <div class="page-hero-label">/ Sobre Mim</div>
+    <h1 class="page-hero-title">
+      <span>Conheça</span>
+      <span class="italic"> minha história</span>
+    </h1>
+  </section>
+
+  <!-- BIO -->
+  <section class="bio-section">
+    <div class="bio-visual">
+      <div class="bio-photo-frame">
+        <div class="bio-photo-placeholder">
+          <span>🥊</span>
+          <p>André Nascimento</p>
+        </div>
+        <div class="bio-photo-border"></div>
+        <div class="bio-photo-accent">Lutador MMA</div>
+      </div>
+    </div>
+
+    <div class="bio-text">
+      <div class="section-label">/ Biografia</div>
+      <h2>Dentro e fora<br><em>do octógono</em></h2>
+
+      <p>Sou André Nascimento, lutador de MMA com uma trajetória construída sobre disciplina, dedicação e superação. Escolhi esse esporte com propósito: dar o meu melhor dentro e fora do octógono, inspirando quem acompanha minha jornada.</p>
+
+      <p>No dia a dia, busco unir a técnica do MMA com uma mentalidade focada e resiliente — porque acredito que a vitória começa muito antes da luta. Cada treino, cada desafio, cada conquista fazem parte de uma história que construo com muito esforço.</p>
+
+      <p>Além dos treinos, encontrei na tecnologia uma forma de ampliar meu alcance. Desenvolvo sites para atletas e negócios do esporte, ajudando profissionais da área a construírem sua presença digital com identidade e propósito.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section">
+    <div class="section-label">/ Habilidades</div>
+    <div class="skills-grid">
+
+      <!-- SOFT SKILLS -->
+      <div class="skills-col">
+        <h3>Soft <em>Skills</em></h3>
+        <div class="soft-skills">
+          <span class="skill-tag">Disciplina</span>
+          <span class="skill-tag">Resiliência</span>
+          <span class="skill-tag">Liderança</span>
+          <span class="skill-tag">Foco</span>
+          <span class="skill-tag">Trabalho em Equipe</span>
+          <span class="skill-tag">Comunicação</span>
+          <span class="skill-tag">Determinação</span>
+          <span class="skill-tag">Autocontrole</span>
+          <span class="skill-tag">Adaptabilidade</span>
+          <span class="skill-tag">Comprometimento</span>
+        </div>
+      </div>
+
+      <!-- HARD SKILLS -->
+      <div class="skills-col">
+        <h3>Hard <em>Skills</em></h3>
+
+        <div class="hard-skill">
+          <div class="hard-skill-header"><span>HTML</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.90"></div></div>
+        </div>
+        <div class="hard-skill">
+          <div class="hard-skill-header"><span>CSS</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.85"></div></div>
+        </div>
+        <div class="hard-skill">
+          <div class="hard-skill-header"><span>JavaScript</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.75"></div></div>
+        </div>
+        <div class="hard-skill">
+          <div class="hard-skill-header"><span>Python</span><span>60%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.60"></div></div>
+        </div>
+        <div class="hard-skill">
+          <div class="hard-skill-header"><span>C#</span><span>50%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.50"></div></div>
+        </div>
+        <div class="hard-skill">
+          <div class="hard-skill-header"><span>Git & GitHub</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="0.70"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="cta-inner">
+      <p>Quer saber mais?</p>
+      <h2>Veja meus projetos.</h2>
+      <a href="projetos.html" class="btn-primary">Ver Projetos</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">AN</div>
+    <p>© 2025 André Nascimento · Lutador de MMA & Desenvolvedor Web</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
